@@ -1,0 +1,75 @@
+{
+    "dataset": {
+        "total": 9416,
+        "normal": 4414,
+        "stone": 5002
+    },
+    "split": {
+        "train": 6590,
+        "validation": 1413,
+        "test": 1413
+    },
+    "selected_model": "Linear SVM",
+    "models": {
+        "linear_svm": {
+            "best_parameters": {
+                "classifier__C": 0.1
+            },
+            "cross_validation_f1": 0.9984,
+            "validation": {
+                "accuracy": 1.0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "roc_auc": 1.0,
+                "confusion_matrix": [
+                    [
+                        662,
+                        0
+                    ],
+                    [
+                        0,
+                        751
+                    ]
+                ]
+            }
+        },
+        "random_forest": {
+            "validation": {
+                "accuracy": 0.9993,
+                "precision": 0.9987,
+                "recall": 1.0,
+                "f1": 0.9993,
+                "roc_auc": 1.0,
+                "confusion_matrix": [
+                    [
+                        661,
+                        1
+                    ],
+                    [
+                        0,
+                        751
+                    ]
+                ]
+            }
+        }
+    },
+    "test": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "confusion_matrix": [
+            [
+                662,
+                0
+            ],
+            [
+                0,
+                751
+            ]
+        ]
+    },
+    "training_time_seconds": 52.49
+}

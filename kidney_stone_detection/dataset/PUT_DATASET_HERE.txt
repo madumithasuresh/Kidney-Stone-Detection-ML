@@ -1,0 +1,10 @@
+Download the public dataset:
+https://data.mendeley.com/datasets/h6jc4xm4py/1
+
+Create:
+dataset/Normal/
+dataset/stone/
+
+Place the 4,414 Normal and 5,002 Stone images into those folders.
+
+Do not mix training and test copies manually; backend/train.py creates the split.
